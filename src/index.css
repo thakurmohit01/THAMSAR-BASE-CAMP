@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wool: #f6f2e9;
+  --color-wool-deep: #ede6d6;
+  --color-paper: #fcfaf5;
+
+  --color-ink: #1e2226;
+  --color-ink-muted: #4b525a;
+  --color-ink-soft: #6c737c;
+
+  --color-madder: #8f2d2a;
+  --color-madder-dark: #71211e;
+
+  --color-mustard: #d4a024;
+  --color-mustard-soft: #f5ebd0;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Work Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-wool);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.contour-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%231e2226' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M-20 80 C60 40 120 120 200 90 C280 60 340 110 440 70'/%3E%3Cpath d='M-20 130 C70 95 140 165 220 135 C300 105 350 155 440 120'/%3E%3Cpath d='M-20 185 C80 155 150 220 240 190 C320 160 370 205 440 175'/%3E%3Cpath d='M-20 245 C90 220 160 280 250 245 C330 215 380 260 440 235'/%3E%3Cpath d='M-20 310 C80 290 170 345 260 310 C340 280 390 320 440 300'/%3E%3Cpath d='M40 30 C110 -10 180 45 245 20 C310 -5 360 30 410 10'/%3E%3Cpath d='M10 370 C95 345 185 405 275 375 C355 345 400 385 440 365'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
